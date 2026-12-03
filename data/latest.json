@@ -1,6 +1,6 @@
 {
- "date": "2026-12-02",
- "updated": "2026-12-02T02:08:02+06:00",
+ "date": "2026-12-03",
+ "updated": "2026-12-03T07:17:27+06:00",
  "source": "https://www.shwapno.com",
  "items": [
   {
@@ -17,21 +17,6 @@
    "food": "egg",
    "url": "https://www.shwapno.com/egg-loose",
    "image": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/6605329955503b55855d83ae_Egg-Loose_1.webp"
-  },
-  {
-   "id": "6a04147e0939eaa67b44e38f",
-   "sku": "3103642",
-   "name": "Kazi Farms Kitchen Omega 3 Enriched Eggs (12Pieces)",
-   "category": "Eggs",
-   "pack": "12 pcs",
-   "price": 265,
-   "price_per_kg": 401.52,
-   "grams": 660,
-   "grams_estimated": true,
-   "in_stock": true,
-   "food": "egg",
-   "url": "https://www.shwapno.com/kazi-farms-kitchen-omega-3-enriched-eggs-12-pieces",
-   "image": "https://d2t8nl1y0ie1km.cloudfront.net/images/default-product.webp"
   },
   {
    "id": "66376609694b3e503625ed5c",
@@ -2762,21 +2747,6 @@
    "food": "chilli",
    "url": "https://www.shwapno.com/naga-morich-p",
    "image": "https://d2t8nl1y0ie1km.cloudfront.net/images/69a3e56bdd24bc3ba4d864a0_Naga-Morich-P_1.webp"
-  },
-  {
-   "id": "696e025e310037bf2880cd14",
-   "sku": "2400821",
-   "name": "New Alu (Potato) Regular Loose Kg",
-   "category": "Vegetables",
-   "pack": "1 kg",
-   "price": 85,
-   "price_per_kg": 85.0,
-   "grams": 1000,
-   "grams_estimated": false,
-   "in_stock": true,
-   "food": "potato",
-   "url": "https://www.shwapno.com/new-alu",
-   "image": "https://d2t8nl1y0ie1km.cloudfront.net/images/6b06b411d36edf8570beff8f_New-Alu-Potato-Regular-Loose-Kg_1.webp"
   },
   {
    "id": "65eff72b4029080802d13864",
