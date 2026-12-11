@@ -1,6 +1,6 @@
 {
- "date": "2026-12-10",
- "updated": "2026-12-10T23:28:13+06:00",
+ "date": "2026-12-12",
+ "updated": "2026-12-12T00:51:38+06:00",
  "source": "https://www.shwapno.com",
  "items": [
   {
@@ -62,21 +62,6 @@
    "food": "egg",
    "url": "https://www.shwapno.com/purnava-omega-3-enriched-egg-12-pcs-pack-2",
    "image": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/66377495211595380a8f1b79_Purnava-Omega-3-enriched-Egg12-Pcs-Pack_1.webp"
-  },
-  {
-   "id": "6637664e694b3e503625effa",
-   "sku": "3101554",
-   "name": "Purnava Vitamin-E Enriched Egg (12Pcs Pack)",
-   "category": "Eggs",
-   "pack": "12 pcs",
-   "price": 220,
-   "price_per_kg": 333.33,
-   "grams": 660,
-   "grams_estimated": true,
-   "in_stock": true,
-   "food": "egg",
-   "url": "https://www.shwapno.com/purnava-vitamin-e-enriched-egg-12-pcs-pack-2",
-   "image": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/66377496211595380a8f1b7d_Purnava-Vitamin-E-Enriched-Egg-12-Pcs-Pack_1.webp"
   },
   {
    "id": "6680f6d9d214e738cb912a5c",
