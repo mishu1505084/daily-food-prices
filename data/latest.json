@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-16T04:22:45+06:00",
+ "updated": "2026-12-16T19:50:00+06:00",
  "source": "https://www.shwapno.com",
  "items": [
   {
@@ -34,6 +34,21 @@
    "image": "https://d2t8nl1y0ie1km.cloudfront.net/images/default-product.webp"
   },
   {
+   "id": "66376609694b3e503625ed5c",
+   "sku": "3101912",
+   "name": "KaziFarms Kitchen Branded Egg (12Pcs Pack)",
+   "category": "Eggs",
+   "pack": "12 pcs",
+   "price": 200,
+   "price_per_kg": 303.03,
+   "grams": 660,
+   "grams_estimated": true,
+   "in_stock": true,
+   "food": "egg",
+   "url": "https://www.shwapno.com/kfk-branded-egg-12-pcs-pack",
+   "image": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/66377497211595380a8f1b85_KFK-Branded-Egg-12-Pcs-Pack_1.webp"
+  },
+  {
    "id": "6637664e694b3e503625eff0",
    "sku": "3101788",
    "name": "Paragon Brown Egg 12Pcs (12Pcs Pack)",
@@ -47,6 +62,21 @@
    "food": "egg",
    "url": "https://www.shwapno.com/paragon-brown-egg-12-pcs-pack-2",
    "image": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/66377496211595380a8f1b81_Paragon-Brown-Egg-12-Pcs-12-Pcs-Pack_1.webp"
+  },
+  {
+   "id": "6637664e694b3e503625eff5",
+   "sku": "3100878",
+   "name": "Purnava Omega 3 enriched Egg (12Pcs Pack)",
+   "category": "Eggs",
+   "pack": "12 pcs",
+   "price": 280,
+   "price_per_kg": 424.24,
+   "grams": 660,
+   "grams_estimated": true,
+   "in_stock": true,
+   "food": "egg",
+   "url": "https://www.shwapno.com/purnava-omega-3-enriched-egg-12-pcs-pack-2",
+   "image": "https://d2t8nl1y0ie1km.cloudfront.net/images/thumbs/66377495211595380a8f1b79_Purnava-Omega-3-enriched-Egg12-Pcs-Pack_1.webp"
   },
   {
    "id": "6680f6d9d214e738cb912a5c",
@@ -2994,8 +3024,8 @@
    "name": "Piyaj (Onion) Local Loose (P) Kg",
    "category": "Vegetables",
    "pack": "1 kg",
-   "price": 55,
-   "price_per_kg": 55.0,
+   "price": 60,
+   "price_per_kg": 60.0,
    "grams": 1000,
    "grams_estimated": false,
    "in_stock": true,
